@@ -1,7 +1,7 @@
 # Hackathon Submission: SkillHouse - Verifiable Digital Credentials
 
 ## GitHub handle
-iamaanahmad
+sultanafariza07
 
 ## Project Title
 SkillHouse: Verifiable Digital Credentials Platform
@@ -64,7 +64,7 @@ This project showcases Appwrite's power to build scalable, secure, and feature-r
 - [x] Sites
 
 ## Project Repo  
-https://github.com/iamaanahmad/skill-house
+https://github.com/sultanafariza07/skill-house
 
 ## Deployed Site URL
 https://skillhouse.appwrite.network

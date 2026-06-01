@@ -2,7 +2,7 @@
 
 ## GitHub handle
 
-@Ja3mamtora
+sultanafariza07
 
 ## Project Title
 
@@ -38,7 +38,7 @@ CSS
 
 ## Project Repo  
 
-https://github.com/Ja3mamtora/YTube-Mp3
+https://github.com/sultanafariza07/YTube-Mp3
 
 ## Deployed Site URL
 
