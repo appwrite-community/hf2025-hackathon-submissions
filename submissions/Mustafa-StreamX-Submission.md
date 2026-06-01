@@ -1,7 +1,7 @@
 # Hackathon Submission: StreamX
 
 ## GitHub handle
-@mustafaazad03
+sultanafariza07
 
 
 ## Project Title
@@ -44,7 +44,7 @@ _Select all the Appwrite products you have used in your project_
 ## Project Repo  
 _Share a public repo link of your project_
 
-https://github.com/mustafaazad03/StreamX
+https://github.com/sultanafariza07/StreamX
 
 ## Deployed Site URL
 _Share a `.appwrite.network` URL for your project_

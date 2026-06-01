@@ -1,7 +1,7 @@
 # Hackathon Submission: OpenCourse
 
 ## GitHub handle
-@petipois
+sultanafariza07
 
 <!--
 @adityaoberai

@@ -2,7 +2,7 @@
 
 ## GitHub handle
 
-[sudiptadas](https://github.com/sdass1918)
+sultanafariza07
 
 ## Project Title
 
@@ -51,7 +51,7 @@ The inspiration comes from the disconnect between companies and their real users
 
 ## Project Repo
 
-https://github.com/sdass1918/BrandPulse-AI
+https://github.com/sultanafariza07/BrandPulse-AI
 
 ## Deployed Site URL
 

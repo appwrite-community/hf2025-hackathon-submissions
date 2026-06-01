@@ -1,7 +1,7 @@
 # Hackathon Submission: VeriFact AI
 
 ## GitHub handle
-@sanniv0
+sultanafariza07
 
 ## Project Title
 VeriFact AI
@@ -31,7 +31,7 @@ _Select all the Appwrite products you have used in your project_
 - [x] Sites
 
 ## Project Repo  
-https://github.com/sanniv0/VeriFact-AI
+https://github.com/sultanafariza07/VeriFact-AI
 
 ## Deployed Site URL
 https://verifact-ai.appwrite.network/
