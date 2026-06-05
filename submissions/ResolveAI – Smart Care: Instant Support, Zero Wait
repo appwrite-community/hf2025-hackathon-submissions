@@ -1,0 +1,52 @@
+# Hackathon Submission: ResolveAI – Smart Care
+
+## GitHub Handle
+@shraddha05-patil
+
+## Project Title
+**ResolveAI – Smart Care: Instant Support, Zero Wait**
+
+## Project Description
+ResolveAI Smart Care is an AI-powered customer support and care platform that delivers instant, intelligent assistance — eliminating long wait times and frustrating support queues. The platform uses AI to understand user queries, route them intelligently, and resolve issues in real time without needing a human agent for every interaction.
+
+Key features include:
+- AI-driven chat support for instant query resolution
+- Smart ticket creation and management
+- Automated issue categorization and routing
+- User-friendly dashboard for tracking support history
+- Seamless escalation to human agents when needed
+- Fast, responsive interface for both desktop and mobile
+
+## Inspiration behind the Project
+Customer support is one of the most frustrating experiences for users — long hold times, repeated explanations, and slow resolutions. The idea behind ResolveAI Smart Care was to use modern AI to completely reimagine this experience. By making support instant, smart, and available 24/7, the project aims to solve a pain point that affects millions of users and businesses every day.
+
+The name says it all: **Instant Support, Zero Wait.**
+
+## Tech Stack
+The project is built using the following technologies:
+
+- **Frontend:** React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** Appwrite Databases (for tickets, user data, and chat history)
+- **Authentication:** Appwrite Auth (secure user login and session management)
+- **Storage:** Appwrite Storage (attachments and support documents)
+- **AI Integration:** Claude API / OpenAI for intelligent query resolution
+- **Deployment:** Vercel
+
+### Appwrite Products Used
+- [x] Auth
+- [x] Databases
+- [x] Storage
+- [ ] Functions
+- [ ] Messaging
+- [x] Realtime
+- [ ] Sites
+
+## Project Repo
+[https://github.com/shraddha05-patil/ResolveAI-Smart-Care](https://github.com/shraddha05-patil/ResolveAI-Smart-Care)
+
+## Deployed Site URL
+[https://app-zeta-smoky-80.vercel.app](https://app-zeta-smoky-80.vercel.app)
+
+## Demo Video
+[Watch the Demo on Google Drive](https://drive.google.com/file/d/17znlwwivPRCey0BKQTysj7j0jrbi26SW/view?usp=drivesdk)
