@@ -1,0 +1,52 @@
+# Hackathon Submission: Smart Telemedicine for Rural Healthcare
+
+## GitHub Handle
+@Prathammehta07
+
+## Project Title
+**Nabha – Smart Telemedicine for Rural Healthcare**
+
+## Project Description
+Nabha is a smart telemedicine platform designed to bridge the healthcare gap in rural and underserved communities. The platform enables patients in remote areas to connect with doctors virtually, receive AI-assisted health guidance, manage prescriptions, and access medical records — all from a simple web interface without needing to travel to urban hospitals.
+
+Key features include:
+- Patient registration and secure login
+- Virtual doctor consultations
+- AI-powered symptom checker
+- Appointment scheduling and management
+- Digital prescription and medical records
+- Multilingual interface for rural accessibility
+
+## Inspiration behind the Project
+Rural healthcare in India faces a massive challenge — lack of doctors, poor infrastructure, and long distances to the nearest hospital often mean that people delay or avoid treatment entirely. The inspiration for Nabha came from the lived reality of millions of people in villages who cannot access timely, quality medical care.
+
+The goal was to use modern web technology to bring a doctor to every doorstep, digitally — making healthcare accessible, affordable, and immediate for rural communities.
+
+## Tech Stack
+The project is built using the following technologies:
+
+- **Frontend:** React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** Appwrite Databases (for patient records, appointments, prescriptions)
+- **Authentication:** Appwrite Auth (secure patient and doctor login)
+- **Storage:** Appwrite Storage (medical documents, prescription uploads)
+- **Deployment:** Vercel (frontend)
+- **AI Integration:** Claude API / OpenAI for symptom analysis
+
+### Appwrite Products Used
+- [x] Auth
+- [x] Databases
+- [x] Storage
+- [ ] Functions
+- [ ] Messaging
+- [x] Realtime
+- [ ] Sites
+
+## Project Repo
+[https://github.com/Prathammehta07/smart-telemedicine-for-rural-healthcare](https://github.com/Prathammehta07/smart-telemedicine-for-rural-healthcare)
+
+## Deployed Site URL
+[https://nabha-healthcare-system.vercel.app/login](https://nabha-healthcare-system.vercel.app/login)
+
+## Demo Video
+[Watch the Demo on Google Drive](https://drive.google.com/file/d/1tcvzteddkeD-6l0XnMu-K6QGQ3-zbGDN/view?usp=drivesdk)
